@@ -93,10 +93,10 @@ int main() {
         std::cout << "5. Consultar total do carrinho\n";
         std::cout << "6. Aplicar desconto Carrinho Premium\n";
         std::cout << "7. Exibir detalhes do carrinho\n";
-        std::cout << "8. Exibir historico de transações\n";
+        std::cout << "8. Exibir historico de transacoes\n";
         std::cout << "0. Sair\n";
         std::cout << "===================================================\n";
-        opcao = lerInteiro("Escolha uma opção: ");
+        opcao = lerInteiro("Escolha uma opcao: ");
         if (opcao == 1) {
             int tipo = lerInteiro("Tipo de carrinho 1 - Comum | 2 - Premium: ");
             std::string codigo = lerLinha("Código do carrinho: ");
